@@ -1,25 +1,25 @@
-# Product: {{TITLE}}
+# Product: PinRepo SDK
 
-> Filled during `/bootstrap`. Plans are checked against this file; the product-owner reads it first.
+> Plans are checked against this file; the product-owner reads it first.
 
 ## What it is
-{{VISION}}
+Build, preview and lint PinRepo card templates locally.
 
 ## Who it is for
-_TODO: the specific people who have the problem, and what they do today instead._
+Template designers who build PinRepo card templates (Community and Select tiers), and the PinRepo team building first-party starter templates.
 
 ## The problem
-_TODO: what hurts, in the user's words. No solution language._
+"I can't see what my template looks like with real-shaped data, and I only find out it breaks the rules when review rejects it."
 
 ## Non-goals
-_TODO: what this product deliberately will not do. Plans that contradict this are rejected or change this file first._
+No access to real GitHub data or PinRepo accounts. No hosting. Contains nothing about how PinRepo fetches or protects data. Public and MIT-licensed, to attract designers; the product itself stays closed source.
 
 ## What success looks like
-_TODO: one or two measurable signals and the time frame._
+A designer goes from `init` to a template that passes lint on all fixtures in under an hour.
 
 ## How people get it
-_TODO: registry, release binaries, container, app store, hosted service. This decides the stack (see `.claude/skills/project-setup/references/stack-notes.md`)._
+A CLI published to npm once public . Package format and `repo@1` contract: see the product repo's `docs/spec/04-template-system.md`.
 
 ## Companion website
-_TODO: link to the website repo once it exists ({{LINKED_REPO}})._
+Product: PinRepo/app (private). Site: PinRepo/site (private).
 

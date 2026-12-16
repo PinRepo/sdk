@@ -1,6 +1,6 @@
-# {{TITLE}}
+# PinRepo SDK
 
-{{VISION}}
+Build, preview and lint PinRepo card templates locally.
 
 > **New from the `template-oss-tool` template?** Open this repo in Claude Code and run `/bootstrap`. It sets the name, licence, GitHub
 > plumbing, and the stack. Delete this block when it is done.
