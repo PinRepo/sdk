@@ -6,7 +6,7 @@
 Build, preview and lint PinRepo card templates locally.
 
 ## Who it is for
-Template designers who build PinRepo card templates (Community and Select tiers), and the PinRepo team building first-party starter templates.
+First, the PinRepo team building the 3 launch templates (Ledger, Case file, Showcase grid). Later, outside template designers (Community and Select tiers), once PinRepo has 1,000 active embeds. See the product repo's ADR 0002.
 
 ## The problem
 "I can't see what my template looks like with real-shaped data, and I only find out it breaks the rules when review rejects it."
